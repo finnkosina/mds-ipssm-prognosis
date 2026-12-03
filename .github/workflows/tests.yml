@@ -1,0 +1,18 @@
+name: Reproduction checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install package
+        run: python -m pip install -e . -c requirements-reproduce.txt
+      - name: Test statistics and data validation
+        run: python -m unittest discover -s tests -v
+      - name: Rebuild figures from aggregate tables
+        run: python -m mds_landmark figures --output results/ci_figures

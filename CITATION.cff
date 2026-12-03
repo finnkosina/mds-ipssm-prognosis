@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and the data, score and methods publications linked in README.md."
+type: software
+title: "Conditional mortality and prognostic value of IPSS-M in myelodysplastic neoplasms"
+version: 0.1.0
+date-released: 2026-12-02
+authors:
+  - family-names: Kosina
+    given-names: Finn
+  - family-names: Liang
+    given-names: David
+keywords:
+  - myelodysplastic neoplasms
+  - IPSS-M
+  - conditional survival
+  - landmark prediction
+  - prognosis

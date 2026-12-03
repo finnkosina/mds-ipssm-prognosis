@@ -1,0 +1,29 @@
+# Local source data and individual-level derived artifacts
+data/*
+*.zip
+*.parquet
+*.pkl
+*.joblib
+*.rds
+*.RData
+
+# Generated runs; only the aggregate reference tables are tracked
+results/*
+!results/reference.json
+
+# Python environments, caches, build outputs and local configuration
+.venv/
+.tools/
+.test_install/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
